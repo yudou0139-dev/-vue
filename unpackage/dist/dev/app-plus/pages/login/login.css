@@ -1,0 +1,81 @@
+
+body {
+  background-color: #ffffff;
+}
+.login-container {
+  padding: 1.875rem 1.5625rem;
+}
+
+/* 头部样式 */
+.header {
+  margin-top: 2.5rem;
+  margin-bottom: 3.125rem;
+}
+.title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #333;
+  display: block;
+  margin-bottom: 0.625rem;
+}
+.subtitle {
+  font-size: 0.875rem;
+  color: #999;
+}
+
+/* 表单样式 */
+.form-box {
+  margin-bottom: 2.5rem;
+}
+.input-group {
+  display: flex;
+  align-items: center;
+  background-color: #f8f8f8;
+  height: 3.125rem;
+  border-radius: 1.5625rem;
+  padding: 0 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.icon {
+  font-size: 1.125rem;
+  margin-right: 0.625rem;
+  color: #666;
+}
+.input {
+  flex: 1;
+  font-size: 0.9375rem;
+  color: #333;
+}
+.placeholder-style {
+  color: #ccc;
+}
+
+/* 按钮样式 */
+.submit-btn {
+  background: linear-gradient(90deg, #333333, #000000);
+  color: #ffffff;
+  border-radius: 1.5625rem;
+  height: 2.8125rem;
+  line-height: 2.8125rem;
+  font-size: 1rem;
+  font-weight: bold;
+  box-shadow: 0 0.3125rem 0.625rem rgba(0,0,0,0.1);
+}
+.submit-btn::after { border: none;
+}
+
+/* 底部切换提示 */
+.switch-mode {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5625rem;
+  font-size: 0.875rem;
+}
+.gray-text {
+  color: #999;
+}
+.highlight-text {
+  color: #ff4d4f;
+  font-weight: bold;
+  margin-left: 0.3125rem;
+}

@@ -1,0 +1,58 @@
+
+/* 样式保持不变 */
+body { background-color: #f6f6f6;
+}
+.container { padding: 0.9375rem;
+}
+.user-header { display: flex; align-items: center; margin-bottom: 1.25rem; margin-top: 0.625rem;
+}
+.avatar { width: 3.75rem; height: 3.75rem; border-radius: 50%; margin-right: 0.9375rem;
+}
+.nickname { font-size: 1.125rem; font-weight: bold;
+}
+.vip-box { background-color: #fff; border-radius: 0.625rem; padding: 1.25rem; box-shadow: 0 0.3125rem 0.9375rem rgba(0,0,0,0.05);
+}
+.vip-title { display: flex; flex-direction: column; margin-bottom: 1.25rem;
+}
+.title-main { font-size: 1.125rem; font-weight: 800; color: #d4af37; margin-bottom: 0.3125rem;
+}
+.title-sub { font-size: 0.75rem; color: #999;
+}
+.form-group { margin-bottom: 0.9375rem;
+}
+.label { font-size: 0.875rem; color: #333; margin-bottom: 0.5rem; display: block;
+}
+.input-box { background-color: #f9f9f9; height: 2.5rem; border-radius: 0.375rem; padding: 0 0.625rem; font-size: 0.875rem;
+}
+.tags-container { display: flex; flex-wrap: wrap; gap: 0.625rem;
+}
+.tag { padding: 0.375rem 0.9375rem; background-color: #f0f0f0; color: #666; border-radius: 0.9375rem; font-size: 0.8125rem;
+}
+.tag-active { background-color: #ff4d4f; color: #fff;
+}
+.submit-btn { margin-top: 1.5625rem; background: linear-gradient(90deg, #e6b980, #d4af37); color: #fff; border-radius: 1.25rem; font-weight: bold;
+}
+.submit-btn::after { border: none;
+}
+.vip-active { background: linear-gradient(135deg, #2c2c2c, #1a1a1a); color: #fff; text-align: center; padding: 1.875rem 1.25rem;
+}
+.vip-welcome { font-size: 1.25rem; font-weight: bold; color: #e6b980; display: block; margin-bottom: 0.625rem;
+}
+.vip-desc { font-size: 0.8125rem; color: #aaa; display: block; margin-bottom: 1.25rem;
+}
+.back-home-btn { background-color: #e6b980; color: #1a1a1a; border-radius: 1.25rem; width: 60%;
+}
+.logout-btn { margin-top: 1.875rem; background-color: #ffffff; color: #ff4d4f; border-radius: 1.25rem; font-weight: bold; box-shadow: 0 0.125rem 0.375rem rgba(0,0,0,0.05);
+}
+.logout-btn::after { border: none;
+}
+.menu-list { background-color: #fff; border-radius: 0.625rem; margin-top: 1.25rem; padding: 0 0.9375rem; box-shadow: 0 0.125rem 0.625rem rgba(0,0,0,0.03);
+}
+.menu-item { display: flex; justify-content: space-between; align-items: center; padding: 0.9375rem 0; border-bottom: 0.03125rem solid #f5f5f5;
+}
+.menu-item:last-child { border-bottom: none;
+}
+.menu-label { font-size: 0.9375rem; color: #333; font-weight: bold;
+}
+.arrow { color: #ccc; font-size: 1rem;
+}

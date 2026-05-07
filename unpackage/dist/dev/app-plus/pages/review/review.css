@@ -1,0 +1,51 @@
+
+body { background-color: #f5f5f5;
+}
+.container { padding: 0.625rem;
+}
+.goods-info { display: flex; align-items: center; background-color: #fff; padding: 0.625rem; border-radius: 0.5rem; margin-bottom: 0.625rem;
+}
+.goods-img { width: 3.125rem; height: 3.125rem; border-radius: 0.25rem; margin-right: 0.625rem;
+}
+.goods-name { font-size: 0.875rem; color: #333; font-weight: bold; flex: 1;
+}
+.rate-box { background-color: #fff; padding: 0.9375rem; border-radius: 0.5rem; margin-bottom: 0.625rem; display: flex; align-items: center;
+}
+.rate-title { font-size: 0.9375rem; font-weight: bold; margin-right: 0.9375rem;
+}
+.stars { display: flex;
+}
+.star { font-size: 1.5625rem; color: #e5e5e5; margin-right: 0.3125rem; transition: color 0.2s;
+}
+.star-active { color: #ffca28;
+} /* 点亮的金色星星 */
+.input-box { background-color: #fff; padding: 0.9375rem; border-radius: 0.5rem; margin-bottom: 0.625rem; position: relative;
+}
+.textarea { width: 100%; height: 7.5rem; font-size: 0.875rem; line-height: 1.5;
+}
+.word-count { position: absolute; bottom: 0.625rem; right: 0.9375rem; font-size: 0.75rem; color: #999;
+}
+.upload-box { background-color: #fff; padding: 0.9375rem; border-radius: 0.5rem; margin-bottom: 1.25rem;
+}
+.upload-title { font-size: 0.9375rem; font-weight: bold; display: block; margin-bottom: 0.625rem;
+}
+.image-list { display: flex;
+}
+.upload-btn { width: 5rem; height: 5rem; background-color: #f9f9f9; border: 0.0625rem dashed #d9d9d9; border-radius: 0.375rem; display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.upload-icon { font-size: 1.875rem; color: #999; line-height: 1; margin-bottom: 0.3125rem;
+}
+.upload-text { font-size: 0.75rem; color: #999;
+}
+.image-item { position: relative; width: 5rem; height: 5rem;
+}
+.preview-img { width: 100%; height: 100%; border-radius: 0.375rem;
+}
+.delete-img { position: absolute; top: -0.5rem; right: -0.5rem; width: 1.25rem; height: 1.25rem; background-color: rgba(0,0,0,0.5); color: #fff; border-radius: 50%; text-align: center; line-height: 1.125rem; font-size: 0.9375rem;
+}
+.submit-btn { width: 100%; height: 2.75rem; line-height: 2.75rem; background: linear-gradient(90deg, #ff6034, #ee0a24); color: #fff; border-radius: 1.375rem; font-size: 1rem; font-weight: bold; margin-top: 1.25rem;
+}
+.btn-disabled { background: #ccc;
+}
+uni-button::after { border: none;
+}
